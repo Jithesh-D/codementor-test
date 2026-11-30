@@ -1,3 +1,5 @@
 # CodeMentor Test
 
-This is my test repository.
+def greet():
+print("Hi") # IndentationError: expected an indented block
+
